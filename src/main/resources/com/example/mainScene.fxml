@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.MainController">
+   <children>
+      <Button layoutX="255.0" layoutY="255.0" mnemonicParsing="false" onAction="#onClickCalcButton" text="Számít" textFill="#0a599a" />
+      <TextField fx:id="AAxisField" layoutX="207.0" layoutY="127.0" />
+      <TextField fx:id="BAxisField" layoutX="207.0" layoutY="171.0" />
+      <TextField fx:id="CAxisField" layoutX="207.0" layoutY="216.0" />
+      <TextField fx:id="VolumeField" layoutX="207.0" layoutY="292.0" />
+      <Label layoutX="118.0" layoutY="131.0" text="A tengely" textFill="#d30c0c" />
+      <Label layoutX="118.0" layoutY="220.0" text="C tengely" textFill="#d71a1a" />
+      <Label layoutX="118.0" layoutY="175.0" text="B tengely" textFill="#d31010" />
+      <Label layoutX="121.0" layoutY="296.0" text="Térfogat" textFill="#307546" />
+      <Label layoutX="112.0" layoutY="30.0" text="Ellipszoid Térfogatszámító" textFill="#471edd">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="445.0" layoutY="346.0" text="Tóth Gergely Szoft I/N" />
+      <Label layoutX="473.0" layoutY="363.0" text="2026-04-24" />
+   </children>
+</Pane>
