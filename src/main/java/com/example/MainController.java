@@ -23,4 +23,18 @@ public class MainController {
 
     }
 
+    void startCalc() {
+        String aAxisStr = AAxisField.getText();
+        double aAxis = Double.parseDouble(aAxisStr);
+
+        String bAxisStr = BAxisField.getText();
+        double bAxis = Double.parseDouble(bAxisStr);
+
+        String cAxisStr = CAxisField.getText();
+        double cAxis = Double.parseDouble(cAxisStr);
+
+        double volume = Ellipsoid.calcVolume(aAxis, bAxis, cAxis);
+        VolumeField.setText(String.valueOf(volume));
+    }
+
 }
