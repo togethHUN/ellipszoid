@@ -7,3 +7,7 @@
 
 ## Tesztosztály
 - TestEllipsoid.java
+
+
+
+###### Tóth Gergely, Szoft I/N, 2026-04-24

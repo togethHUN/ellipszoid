@@ -1,3 +1,15 @@
+/*
+* File: TestEllipsoid.java
+* Author: Tóth Gergely
+* Copyright: 2026, Tóth Gergely
+* Group: Szoft I/N
+* Date: 2026-04-24
+* Github: https://github.com/togethHUN/
+* Licenc: MIT
+*/
+
+
+
 package com.example;
 import org.testng.annotations.Test;
 import org.testng.Assert;
