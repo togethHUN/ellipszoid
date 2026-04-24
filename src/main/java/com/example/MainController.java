@@ -15,13 +15,16 @@ public class MainController {
     @FXML
     private TextField CAxisField;
 
-    @FXML
-    private TextField VolumeField;
+    @FXML TextField VolumeField;
 
     @FXML
     void onClickCalcButton(ActionEvent event) {
-
+        this.startCalc();
     }
+
+
+
+
 
     void startCalc() {
         String aAxisStr = AAxisField.getText();
@@ -33,8 +36,16 @@ public class MainController {
         String cAxisStr = CAxisField.getText();
         double cAxis = Double.parseDouble(cAxisStr);
 
-        double volume = Ellipsoid.calcVolume(aAxis, bAxis, cAxis);
-        VolumeField.setText(String.valueOf(volume));
+        if(Ellipsoid.calcVolume(aAxis, bAxis, cAxis) > 0.0) {
+            double volume = Ellipsoid.calcVolume(aAxis, bAxis, cAxis);
+            VolumeField.setText(String.valueOf(volume));
+        }else{
+            VolumeField.setText("Hibás adat!");
+        }
+        
+
+
+
     }
 
 }
